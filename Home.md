@@ -7,6 +7,5 @@ Esta Wiki é um espaço para documentar e compartilhar informações sobre o pro
 
 Sinta-se à vontade para explorar esta Wiki e aprender mais sobre o projeto Toruga. Se tiver alguma dúvida ou sugestão, não hesite em nos contatar. Estamos sempre trabalhando para melhorar e aprimorar nossa solução de monitoramento de água e esperamos poder contribuir para uma gestão mais eficiente e sustentável da água em todo o mundo.
 
-
-
 ![WhatsApp-Video-2023-05-06-at-18 51 33](https://user-images.githubusercontent.com/82053996/236648039-414f0b19-43cd-45d6-b426-2dbc60fc9c5a.gif)
+
