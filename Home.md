@@ -1,5 +1,5 @@
 # Toruga 
-**Bem-vindo à Wiki do projeto Toruga!**
+**Boas vindas à Wiki do projeto Toruga!**
 
 O projeto Toruga é um sistema de monitoramento de parâmetros de qualidade da água. Nosso objetivo é fornecer informações precisas e em tempo real sobre essa qualidade e o nível de água nas caixas d'água, permitindo que os usuários tomem decisões mais informadas sobre o uso da água e a manutenção do sistema.
 
